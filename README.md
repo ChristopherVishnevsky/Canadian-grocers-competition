@@ -1,1 +1,3 @@
-# Canadian-grocers-competition
+# Canadian Grocers Competition
+
+# Work in progress
